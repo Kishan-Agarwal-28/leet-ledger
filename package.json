@@ -1,0 +1,25 @@
+{
+  "name": "leet-ledger",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite build --watch",
+    "dev:content": "vite build --config vite.content.config.ts --watch",
+    "dev:background": "vite build --config vite.background.config.ts --watch",
+    "build:popup": "vite build",
+    "build:content": "vite build --config vite.content.config.ts",
+    "build:background": "vite build --config vite.background.config.ts",
+    "build": "npm run build:popup && npm run build:content && npm run build:background"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.2.2",
+    "@types/chrome": "^0.0.281",
+    "@types/node": "^25.5.0",
+    "postcss": "^8.5.8",
+    "sharp": "^0.34.5",
+    "tailwindcss": "^4.2.2",
+    "typescript": "~5.9.3",
+    "vite": "^8.0.1"
+  }
+}
